@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پژوهش نام‌گذاری برند بستنی فوق‌لوکس ایرانی</title>
+    
+    <!-- Load Vazirmatn Font -->
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.0.0/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Vazirmatn', 'sans-serif'],
+                        serif: ['Georgia', 'serif'], // For logo mockups
+                    },
+                    colors: {
+                        luxury: {
+                            50: '#fbfbfb',
+                            100: '#f4f4f5',
+                            200: '#e4e4e7',
+                            300: '#d4d4d8',
+                            400: '#a1a1aa',
+                            500: '#71717a',
+                            600: '#52525b',
+                            700: '#3f3f46',
+                            800: '#27272a',
+                            900: '#18181b',
+                            gold: '#b48e4b',
+                            goldlight: '#dfc79b',
+                            ice: '#8ecae6',
+                            icedark: '#219ebc',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #fcfcfc;
+            color: #18181b;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Elegant Scrollbar */
+        ::-webkit-scrollbar {
+            width: 4px;
+            height: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #e4e4e7;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b48e4b;
+        }
+
+        /* Glassmorphism Panels */
+        .panel {
+            background: #ffffff;
+            border: 1px solid #f4f4f5;
+            box-shadow: 0 4px 24px -12px rgba(0, 0, 0, 0.04);
+            border-radius: 1rem;
+        }
+
+        /* Chart constraints */
+        .chart-wrapper {
+            position: relative;
+            width: 100%;
+            height: 280px;
+            margin: 0 auto;
+        }
+
+        @media (min-width: 768px) {
+            .chart-wrapper {
+                height: 320px;
+            }
+        }
+
+        /* Interactive List Items */
+        .list-item {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            border-left: 3px solid transparent;
+            cursor: pointer;
+        }
+        
+        .list-item:hover {
+            background-color: #fafafa;
+            border-left-color: #e4e4e7;
+        }
+
+        .list-item.active {
+            background-color: #fbfbfc; /* Very slight cool tint */
+            border-left-color: #b48e4b; /* Gold accent */
+            box-shadow: 0 2px 8px -4px rgba(0,0,0,0.05);
+        }
+
+        /* Typography & Decor */
+        .text-gold { color: #b48e4b; }
+        .bg-gold { background-color: #b48e4b; }
+        .border-gold { border-color: #b48e4b; }
+
+        .logo-font {
+            font-family: 'Georgia', serif;
+            letter-spacing: 0.15em;
+        }
+
+        .premium-icon {
+            font-style: normal;
+            background: linear-gradient(135deg, #b48e4b, #dfc79b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-luxury-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="text-xl premium-icon">✦</span>
+                <h1 class="text-base sm:text-lg font-bold text-luxury-900 tracking-tight">پژوهش معماری برند</h1>
+            </div>
+            <div class="hidden sm:block text-xs font-medium text-luxury-500 tracking-widest uppercase">
+                Premium Gelato Naming Report
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+        
+        <header class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+            <h2 class="text-xs font-bold text-gold tracking-[0.2em] uppercase mb-4">Strategic Naming Research</h2>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-luxury-900 mb-6 leading-tight">
+                هویت‌سازی برای <br class="hidden sm:block"/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-l from-luxury-800 to-luxury-500">
+                    جلاتوی فوق‌لوکس ایرانی
+                </span>
+            </h1>
+            <p class="text-sm sm:text-base text-luxury-600 leading-loose mb-8 font-light">
+                این پژوهش مبتنی بر ریشه‌شناسی عمیق ایران باستان، روانشناسی آواها (Neuromarketing) و تحلیل رفتار مصرف‌کننده است. هدف، استخراج نام‌هایی است که حس لطافت خامه، سرمای مطبوع و اصالت یک برند جهانی را در کالبد یک واژه مجسم کنند.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3 text-xs">
+                <span class="px-4 py-2 rounded-md bg-white border border-luxury-200 text-luxury-700 shadow-sm">🧊 تداعی‌گر برودت</span>
+                <span class="px-4 py-2 rounded-md bg-white border border-luxury-200 text-luxury-700 shadow-sm">⚜️ پرستیژ پریمیوم</span>
+                <span class="px-4 py-2 rounded-md bg-white border border-luxury-200 text-luxury-700 shadow-sm">💠 اِتیمولوژی اصیل</span>
+            </div>
+        </header>
+
+        <section class="mb-12 sm:mb-20">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+                <div class="panel p-6 sm:p-8">
+                    <div class="text-2xl mb-4 premium-icon">✧</div>
+                    <h4 class="font-bold text-luxury-900 mb-2">لطافت آوایی (Softness)</h4>
+                    <p class="text-xs sm:text-sm text-luxury-500 leading-relaxed font-light">بکارگیری صامت‌های نرم (ل، م، ن، و) که در ضمیر ناخودآگاه، بافت کشدار و خامه‌ای جلاتوی اصیل را شبیه‌سازی می‌کنند.</p>
+                </div>
+                <div class="panel p-6 sm:p-8">
+                    <div class="text-2xl mb-4 text-luxury-icedark">❄︎</div>
+                    <h4 class="font-bold text-luxury-900 mb-2">طنین خنکی (Crispness)</h4>
+                    <p class="text-xs sm:text-sm text-luxury-500 leading-relaxed font-light">استفاده از مصوت‌های شفاف و حروف صفیری (س، ش) جهت انتقال حس برخورد هوای خنک و القای طراوت یخی در ذهن مخاطب.</p>
+                </div>
+                <div class="panel p-6 sm:p-8">
+                    <div class="text-2xl mb-4 premium-icon">♕</div>
+                    <h4 class="font-bold text-luxury-900 mb-2">جایگاه لوکس (Premium)</h4>
+                    <p class="text-xs sm:text-sm text-luxury-500 leading-relaxed font-light">احیای واژگان مهجور با ریشه‌های باستانی (اوستایی/پهلوی) که به دلیل بکر بودن، مستقیماً جایگاه برند را ارتقا می‌دهند.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="explorer-section" class="mb-16">
+            <div class="flex flex-col lg:flex-row gap-6 sm:gap-8">
+                
+                <!-- Left Panel: Detail Dashboard (Sticky on Desktop, Top on Mobile) -->
+                <div id="detail-panel" class="w-full lg:w-[45%] flex flex-col gap-6 lg:sticky lg:top-24 h-fit">
+                    
+                    <!-- Detail Card -->
+                    <div class="panel p-6 sm:p-8 relative overflow-hidden">
+                        <!-- Decorative background accent -->
+                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-luxury-100 rounded-full blur-3xl opacity-50 pointer-events-none"></div>
+
+                        <div class="flex justify-between items-start border-b border-luxury-100 pb-6 mb-6">
+                            <div>
+                                <h2 id="detail-name-fa" class="text-3xl sm:text-4xl font-black text-luxury-900 mb-2">...</h2>
+                                <h3 id="detail-name-en" class="text-sm sm:text-base text-luxury-400 font-medium tracking-[0.3em] uppercase">...</h3>
+                            </div>
+                            <div class="text-center flex flex-col items-center justify-center bg-luxury-50 border border-luxury-100 rounded-lg p-3 min-w-[70px]">
+                                <div class="text-[10px] text-luxury-500 mb-1 uppercase tracking-wider">امتیاز</div>
+                                <div id="detail-score" class="text-2xl font-bold text-luxury-900">0</div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
+                            <div>
+                                <span class="text-[10px] font-bold text-luxury-400 uppercase tracking-widest block mb-2">معنای واژه</span>
+                                <p id="detail-meaning" class="text-sm font-medium text-luxury-800 leading-relaxed">...</p>
+                            </div>
+                            <div>
+                                <span class="text-[10px] font-bold text-luxury-400 uppercase tracking-widest block mb-2">ریشه تاریخی</span>
+                                <span id="detail-root" class="inline-block border border-luxury-200 text-luxury-600 px-3 py-1 rounded text-xs font-medium bg-luxury-50">...</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-6">
+                            <div>
+                                <span class="text-[10px] font-bold text-luxury-400 uppercase tracking-widest block mb-2">تحلیل تناسب با برند</span>
+                                <p id="detail-relevance" class="text-xs sm:text-sm text-luxury-600 leading-loose text-justify">...</p>
+                            </div>
+                            <div class="bg-luxury-50 p-4 rounded-md border border-luxury-100">
+                                <span class="text-[10px] font-bold text-luxury-400 uppercase tracking-widest block mb-2">حس منتقل‌شده (Vibe)</span>
+                                <p id="detail-vibe" class="text-sm text-luxury-800 font-medium">...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Visual Assets Card (Chart & Logo) -->
+                    <div class="grid grid-cols-1 gap-6">
+                        <!-- Chart -->
+                        <div class="panel p-6">
+                            <h4 class="text-[10px] font-bold text-center text-luxury-400 mb-4 uppercase tracking-[0.2em]">پروفایل قدرت برند</h4>
+                            <div class="chart-wrapper">
+                                <canvas id="brandRadarChart"></canvas>
+                            </div>
+                        </div>
+                        
+                        <!-- Minimal Logo Mockup -->
+                        <div class="panel p-8 bg-luxury-900 text-center relative overflow-hidden group">
+                            <!-- Subtle reflection effect -->
+                            <div class="absolute inset-0 bg-gradient-to-br from-white/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                            
+                            <h4 class="text-[10px] text-luxury-400 uppercase tracking-[0.2em] mb-6">هویت بصری پیشنهادی</h4>
+                            <div class="logo-font text-3xl sm:text-4xl text-white mb-3 font-light tracking-[0.2em]" id="detail-logo-en">GELATO</div>
+                            <div class="text-[10px] text-goldlight tracking-[0.3em] uppercase">Premium Gelateria</div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="w-full lg:w-[55%] panel flex flex-col h-[600px] lg:h-[calc(100vh-8rem)] min-h-[600px]">
+                    <!-- Toolbar -->
+                    <div class="p-4 sm:p-5 border-b border-luxury-100 flex justify-between items-center bg-white rounded-t-xl z-10">
+                        <div class="font-bold text-luxury-900 text-sm sm:text-base">بانک اسامی (۳۰ مورد)</div>
+                        <div class="flex gap-2">
+                            <button onclick="sortData('overall')" id="sort-overall" class="text-[10px] sm:text-xs bg-luxury-900 text-white px-3 py-1.5 rounded transition font-medium tracking-wide">رتبه برتر</button>
+                            <button onclick="sortData('luxury')" id="sort-luxury" class="text-[10px] sm:text-xs bg-luxury-100 text-luxury-700 hover:bg-luxury-200 px-3 py-1.5 rounded transition font-medium tracking-wide">لوکس‌ترین</button>
+                        </div>
+                    </div>
+
+                    <!-- Scrollable List -->
+                    <div class="overflow-y-auto flex-1 p-2 sm:p-3 scroll-smooth" id="names-list-container">
+                        <!-- Items injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        // --- DATA STORAGE (Intact & Unchanged) ---
+        const brandNames = [
+            {
+                id: 1,
+                nameFa: "نوشا",
+                nameEn: "Nusha",
+                meaning: "گوارا، شیرین، نوشیدنی جاودانگی",
+                root: "فارسی کهن / اوستایی",
+                vibe: "شیرینی، لذت، زندگی",
+                relevance: "واژه «نوش» مستقیماً به طعم شیرین و دلچسب اشاره دارد. در ناخودآگاه ایرانی، نوشا حس یک دسر حیات‌بخش، خنک و بهشتی را تداعی می‌کند.",
+                scores: { luxury: 85, modern: 90, global: 95, logo: 90, memory: 98 },
+                overall: 92
+            },
+            {
+                id: 2,
+                nameFa: "آویژه",
+                nameEn: "Avizhe",
+                meaning: "خالص، ناب، بکر",
+                root: "پهلوی (پارسی میانه)",
+                vibe: "اصالت، خلوص، لوکس بودن",
+                relevance: "برای یک جلاتوی پریمیوم، «خلوص مواد اولیه» مهم‌ترین شعار است. آویژه دقیقا حس یک بستنی بدون ناخالصی و کاملا ارگانیک را منتقل می‌کند.",
+                scores: { luxury: 95, modern: 85, global: 75, logo: 88, memory: 80 },
+                overall: 85
+            },
+            {
+                id: 3,
+                nameFa: "سارین",
+                nameEn: "Sarin",
+                meaning: "خالص، پاکیزه",
+                root: "فارسی",
+                vibe: "شفافیت، خنکی، لطافت",
+                relevance: "آوای «سین» و «ر» در کنار هم حس جریان خنک هوا را می‌دهد. تلفظ بین‌المللی بسیار راحتی دارد (شبیه Serene در انگلیسی به معنای آرامش).",
+                scores: { luxury: 90, modern: 95, global: 98, logo: 92, memory: 90 },
+                overall: 93
+            },
+            {
+                id: 4,
+                nameFa: "ملورین",
+                nameEn: "Melorin",
+                meaning: "مروارید",
+                root: "ایرانی باستان",
+                vibe: "گردی، لطافت، سفیدی، ارزش",
+                relevance: "مروارید نماد بی‌نقصی، سفیدی خالص و سطحی صیقلی است؛ دقیقا همان حسی که یک اسکوپ جلاتوی وانیلی گران‌قیمت باید در دهان ایجاد کند.",
+                scores: { luxury: 98, modern: 92, global: 85, logo: 95, memory: 88 },
+                overall: 92
+            },
+            {
+                id: 5,
+                nameFa: "نیلا",
+                nameEn: "Nila",
+                meaning: "به رنگ نیل، آبی لاجوردی",
+                root: "سانسکریت / فارسی کهن",
+                vibe: "سرمای یخ، شب، رمز و راز",
+                relevance: "رنگ آبی در روانشناسی رنگ‌ها نشان‌دهنده سرما و خنکی است. نیلا اسمی مینیمال، بی‌نهایت مدرن و برای نسل Z بسیار جذاب است.",
+                scores: { luxury: 88, modern: 98, global: 95, logo: 90, memory: 95 },
+                overall: 93
+            },
+            {
+                id: 6,
+                nameFa: "ویونا",
+                nameEn: "Viyona",
+                meaning: "عروس، دختری با چهره زیبا",
+                root: "اوستایی",
+                vibe: "زیبایی، شکوه، لطافت زنانه",
+                relevance: "آوای آن بسیار شبیه به Vanilla و Vienna است که ناخودآگاه حس شیرینی و دسرهای اروپایی را در یک بستر کاملا اصیل ایرانی زنده می‌کند.",
+                scores: { luxury: 92, modern: 90, global: 92, logo: 85, memory: 88 },
+                overall: 90
+            },
+            {
+                id: 7,
+                nameFa: "پرنیان",
+                nameEn: "Parnian",
+                meaning: "حریر حاشیه‌دار، ابریشم لطیف",
+                root: "فارسی",
+                vibe: "لطافت، نرمی، کشسانی",
+                relevance: "بافت یک بستنی ایتالیایی (جلاتو) باید مثل حریر نرم و کشدار باشد. پرنیان این بافت نرم را به زیبایی در قالب یک واژه تصویرسازی می‌کند.",
+                scores: { luxury: 90, modern: 80, global: 70, logo: 85, memory: 85 },
+                overall: 82
+            },
+            {
+                id: 8,
+                nameFa: "لیان",
+                nameEn: "Lian",
+                meaning: "درخشان، تابان",
+                root: "فارسی (گویش جنوبی/بوشهر)",
+                vibe: "درخشش، تازگی، مدرنیته",
+                relevance: "یک اسم مینیمال و کوتاه که درخشش رویه براق دسرهای لوکس را تداعی می‌کند. نوشتار انگلیسی آن برای تابلوهای نئونی فوق‌العاده است.",
+                scores: { luxury: 85, modern: 95, global: 95, logo: 98, memory: 92 },
+                overall: 93
+            },
+            {
+                id: 9,
+                nameFa: "ژیکان",
+                nameEn: "Zhikan",
+                meaning: "قطره باران آرام و زیبا",
+                root: "کردی / ایرانی",
+                vibe: "طراوت، قطره، ذوب شدن",
+                relevance: "حس قطره‌ای از یک دسر خنک که در دهان آب می‌شود. حرف «ژ» در برندینگ همیشه حس لوکس و فرانسوی/خاص بودن را منتقل می‌کند.",
+                scores: { luxury: 95, modern: 88, global: 80, logo: 88, memory: 85 },
+                overall: 87
+            },
+            {
+                id: 10,
+                nameFa: "برفینا",
+                nameEn: "Barfina",
+                meaning: "از جنس برف، برفی",
+                root: "فارسی",
+                vibe: "سرما، سفیدی، یخ",
+                relevance: "ارتباط مستقیم با سرما و یخ. پسوند «ینا» آن را از حالت یک کلمه عادی خارج کرده و به آن شخصیتی برنده‌پذیر و فانتزی داده است.",
+                scores: { luxury: 80, modern: 85, global: 88, logo: 85, memory: 95 },
+                overall: 86
+            },
+            {
+                id: 11,
+                nameFa: "مینو",
+                nameEn: "Minoo",
+                meaning: "بهشت، جهان معنوی",
+                root: "پهلوی (مینوگ)",
+                vibe: "لذت بهشتی، حس خوب، آرامش",
+                relevance: "خوردن یک بستنی باکیفیت تجربه‌ای بهشتی است. مینو آوایی بسیار نرم (حضور م و ن) دارد که حس خامه را تقویت می‌کند.",
+                scores: { luxury: 85, modern: 75, global: 85, logo: 80, memory: 98 },
+                overall: 84
+            },
+            {
+                id: 12,
+                nameFa: "رونیا",
+                nameEn: "Ronia",
+                meaning: "اصیل و با نژاد",
+                root: "فارسی",
+                vibe: "اصالت، پرستیژ، لوکس",
+                relevance: "برای برندی که می‌خواهد تاکید کند از مواد اولیه 100٪ اصیل و واقعی استفاده می‌کند. کوتاه، بین‌المللی و بسیار شیک است.",
+                scores: { luxury: 92, modern: 92, global: 92, logo: 90, memory: 90 },
+                overall: 91
+            },
+            {
+                id: 13,
+                nameFa: "کیانا",
+                nameEn: "Kiana",
+                meaning: "طبیعت، جوهر هستی",
+                root: "فارسی",
+                vibe: "ارگانیک، طبیعی، تازگی",
+                relevance: "ایده‌آل برای لاین بستنی‌های میوه‌ای (سوربه) و وگان که بر پایه عناصر خالص طبیعت ساخته می‌شوند.",
+                scores: { luxury: 85, modern: 88, global: 90, logo: 85, memory: 92 },
+                overall: 88
+            },
+            {
+                id: 14,
+                nameFa: "تیراژه",
+                nameEn: "Tiraje",
+                meaning: "رنگین‌کمان",
+                root: "فارسی",
+                vibe: "رنگارنگ، شادی، تنوع طعم",
+                relevance: "ویترین یک بستنی‌فروشی لوکس پر از رنگ‌های جذاب است. تیراژه این تنوع رنگ و شادی را به زیبایی در یک کلمه اصیل بیان می‌کند.",
+                scores: { luxury: 85, modern: 80, global: 70, logo: 82, memory: 88 },
+                overall: 81
+            },
+            {
+                id: 15,
+                nameFa: "روژا",
+                nameEn: "Rozha",
+                meaning: "روز روشن",
+                root: "کردی / ایرانی",
+                vibe: "روشنایی، گرمای مطبوع، تابستان",
+                relevance: "بستنی نماد روزهای روشن و آفتابی تابستان است. آوای «ژ» به آن شخصیتی پرمیوم و متفاوت می‌بخشد.",
+                scores: { luxury: 90, modern: 92, global: 85, logo: 88, memory: 85 },
+                overall: 88
+            },
+            {
+                id: 16,
+                nameFa: "آیلا",
+                nameEn: "Ayla",
+                meaning: "هاله دور ماه",
+                root: "ترکی / استفاده در فارسی",
+                vibe: "نور ملایم، خنکی شبانه، جادو",
+                relevance: "ماه همیشه سرد و درخشان تصور می‌شود. آیلا حسی از یک محصول درخشان، خاص و دست‌نیافتنی (لوکس) ایجاد می‌کند.",
+                scores: { luxury: 92, modern: 95, global: 95, logo: 95, memory: 90 },
+                overall: 93
+            },
+            {
+                id: 17,
+                nameFa: "تیدا",
+                nameEn: "Tida",
+                meaning: "زاده خورشید",
+                root: "پهلوی",
+                vibe: "انرژی، درخشش، تولد",
+                relevance: "یک کلمه 4 حرفی بسیار مدرن. تضاد مفهومی خورشید و بستنی می‌تواند جذابیت مارکتینگ ایجاد کند (خنکی در برابر حرارت).",
+                scores: { luxury: 88, modern: 98, global: 90, logo: 92, memory: 88 },
+                overall: 91
+            },
+            {
+                id: 18,
+                nameFa: "ماه‌فام",
+                nameEn: "Mahfam",
+                meaning: "به رنگ ماه، درخشان و سفید",
+                root: "فارسی",
+                vibe: "سفیدی مطلق، درخشش، کلاسیک",
+                relevance: "بهترین نام برای توصیف بافت درخشان و سفید بستنی‌های پایه شیر و خامه. ترکیبی کاملا شاعرانه و سطح بالا.",
+                scores: { luxury: 95, modern: 75, global: 60, logo: 85, memory: 80 },
+                overall: 79
+            },
+            {
+                id: 19,
+                nameFa: "وانا",
+                nameEn: "Vana",
+                meaning: "روشن و درخشان",
+                root: "اوستایی",
+                vibe: "سادگی، خلوص، وانیل",
+                relevance: "تشابه آوایی بی‌نظیری با کلمه Vanilla دارد که آن را برای یک برند جهانی و در عین حال کاملا دارای ریشه ایرانی، بی‌نقص می‌کند.",
+                scores: { luxury: 85, modern: 95, global: 98, logo: 95, memory: 92 },
+                overall: 93
+            },
+            {
+                id: 20,
+                nameFa: "انوشا",
+                nameEn: "Anosha",
+                meaning: "جاودانه، نوشابه بی‌مرگی",
+                root: "اوستایی",
+                vibe: "اکسیر، لوکس، خاص",
+                relevance: "در افسانه‌ها نوشیدنی خدایان بوده است. انتخابی بی‌نظیر برای برندی که می‌خواهد محصولش را به عنوان یک اکسیر شادی‌بخش معرفی کند.",
+                scores: { luxury: 95, modern: 85, global: 88, logo: 90, memory: 85 },
+                overall: 88
+            },
+            {
+                id: 21,
+                nameFa: "دلا",
+                nameEn: "Dela",
+                meaning: "از ته دل، عزیز",
+                root: "فارسی",
+                vibe: "صمیمیت، عشق، خوشمزگی",
+                relevance: "بسیار کوتاه، دوستانه و اینستاگرامی. مناسب برای برندی که می‌خواهد علاوه بر لوکس بودن، حس صمیمیت و حال خوب (Joy) را منتقل کند.",
+                scores: { luxury: 80, modern: 98, global: 92, logo: 95, memory: 98 },
+                overall: 92
+            },
+            {
+                id: 22,
+                nameFa: "آسو",
+                nameEn: "Aso",
+                meaning: "افق طلایی، نسیم صبح",
+                root: "کردی / پهلوی",
+                vibe: "نسیم خنک، شروع جدید، سادگی",
+                relevance: "سه‌حرفی و فوق‌العاده برای طراحی لوگو. تداعی‌کننده نسیم خنکی است که حس تازگی بستنی را القا می‌کند.",
+                scores: { luxury: 85, modern: 95, global: 95, logo: 98, memory: 92 },
+                overall: 93
+            },
+            {
+                id: 23,
+                nameFa: "نارین",
+                nameEn: "Narin",
+                meaning: "تر و تازه، ظریف و لطیف",
+                root: "فارسی",
+                vibe: "ظرافت، تازگی، تردی",
+                relevance: "هم حس تازگی مواد اولیه را می‌دهد و هم ظرافت در دیزاین و گارنیش بستنی‌های لوکس را بیان می‌کند.",
+                scores: { luxury: 88, modern: 85, global: 85, logo: 88, memory: 90 },
+                overall: 87
+            },
+            {
+                id: 24,
+                nameFa: "پارمیدا",
+                nameEn: "Parmida",
+                meaning: "بهشت کوچک، شاهدخت هخامنشی",
+                root: "پارسی باستان",
+                vibe: "تاریخ، شکوه، شیرینی",
+                relevance: "یک نام کلاسیک و لوکس که حس پرستیژ بالایی دارد. «بهشت کوچک» استعاره زیبایی برای یک کاسه بستنی خوشمزه است.",
+                scores: { luxury: 92, modern: 75, global: 80, logo: 80, memory: 85 },
+                overall: 82
+            },
+            {
+                id: 25,
+                nameFa: "شمین",
+                nameEn: "Shamin",
+                meaning: "خوشبو، عطرآگین",
+                root: "فارسی",
+                vibe: "رایحه، عطر وانیل و توت‌فرنگی",
+                relevance: "بوییدن رایحه بستنی قبل از چشیدن آن بخشی از تجربه لوکس است. شمین مستقیماً حس بویایی مخاطب را تحریک می‌کند.",
+                scores: { luxury: 88, modern: 85, global: 82, logo: 85, memory: 88 },
+                overall: 85
+            },
+            {
+                id: 26,
+                nameFa: "برنا",
+                nameEn: "Borna",
+                meaning: "جوان، شاداب",
+                root: "فارسی",
+                vibe: "انرژی، جوانی، طراوت",
+                relevance: "بستنی محصولی است که کودک درون را بیدار می‌کند و حس جوانی و شادابی می‌دهد. برنا آوایی محکم و قوی برای تابلو دارد.",
+                scores: { luxury: 80, modern: 88, global: 88, logo: 90, memory: 90 },
+                overall: 87
+            },
+            {
+                id: 27,
+                nameFa: "هیوا",
+                nameEn: "Hiva",
+                meaning: "امید، نسیم خنک",
+                root: "کردی / ایرانی",
+                vibe: "خنکی، سبکی، رهایی",
+                relevance: "معنای نسیم خنک آن مستقیما با محصول مرتبط است. فرم نوشتاری آن در انگلیسی (Hiva) بسیار شیک و متقارن است.",
+                scores: { luxury: 85, modern: 92, global: 92, logo: 95, memory: 92 },
+                overall: 91
+            },
+            {
+                id: 28,
+                nameFa: "آوید",
+                nameEn: "Avid",
+                meaning: "دانش، پاک و بی‌عیب",
+                root: "اوستایی",
+                vibe: "خلوص، مدرنیته، تخصص",
+                relevance: "آوای آن بسیار تمیز و مدرن است. دلالت بر این دارد که برند شما با دانش تخصصی (آرتیزان) و بدون نقص بستنی تولید می‌کند.",
+                scores: { luxury: 90, modern: 95, global: 95, logo: 90, memory: 88 },
+                overall: 91
+            },
+            {
+                id: 29,
+                nameFa: "یسنا",
+                nameEn: "Yasna",
+                meaning: "پرستش، ستایش",
+                root: "اوستایی",
+                vibe: "احترام، پاکی، ارزش والا",
+                relevance: "نامی بسیار لطیف با آوای «س» که نرمی را القا می‌کند. مناسب برای برندی که محصولش قابل ستایش و در بالاترین سطح کیفیت است.",
+                scores: { luxury: 95, modern: 85, global: 85, logo: 88, memory: 90 },
+                overall: 88
+            },
+            {
+                id: 30,
+                nameFa: "روژان",
+                nameEn: "Rojan",
+                meaning: "روزها، روشنایی",
+                root: "کردی / ایرانی",
+                vibe: "درخشش، گرمای تابستان، لذت",
+                relevance: "یک اسم پرطنین که در کنار بستنی تضاد زیبایی از سرما و روزهای آفتابی می‌سازد. تلفظ فرانسوی‌طور جذابی دارد.",
+                scores: { luxury: 88, modern: 90, global: 85, logo: 85, memory: 88 },
+                overall: 87
+            }
+        ];
+
+        // --- STREAMING_CHUNK:State and Element setup ---
+        let currentData = [...brandNames];
+        let selectedNameId = 1;
+        let radarChartInstance = null;
+
+        const listContainer = document.getElementById('names-list-container');
+        
+        // Detail panel elements
+        const dNameFa = document.getElementById('detail-name-fa');
+        const dNameEn = document.getElementById('detail-name-en');
+        const dScore = document.getElementById('detail-score');
+        const dMeaning = document.getElementById('detail-meaning');
+        const dRoot = document.getElementById('detail-root');
+        const dRelevance = document.getElementById('detail-relevance');
+        const dVibe = document.getElementById('detail-vibe');
+        const dLogo = document.getElementById('detail-logo-en');
+        
+        // Buttons
+        const btnOverall = document.getElementById('sort-overall');
+        const btnLuxury = document.getElementById('sort-luxury');
+
+        // --- STREAMING_CHUNK:Initialization and List Render ---
+        function init() {
+            Chart.defaults.font.family = "'Vazirmatn', sans-serif";
+            sortData('overall'); 
+            renderList();
+            updateDetails(selectedNameId);
+        }
+
+        function renderList() {
+            listContainer.innerHTML = '';
+            
+            currentData.forEach(item => {
+                const isActive = item.id === selectedNameId;
+                
+                const card = document.createElement('div');
+                card.className = `list-item p-4 mb-2 rounded-lg flex justify-between items-center ${isActive ? 'active' : ''}`;
+                card.onclick = () => handleSelect(item.id);
+                
+                card.innerHTML = `
+                    <div class="flex-1 pr-2">
+                        <div class="flex items-center gap-3 mb-1">
+                            <span class="font-bold text-base text-luxury-900">${item.nameFa}</span>
+                            <span class="text-[10px] text-luxury-400 uppercase tracking-widest">${item.nameEn}</span>
+                        </div>
+                        <div class="text-[11px] text-luxury-500 truncate max-w-[220px] sm:max-w-[300px]">${item.meaning}</div>
+                    </div>
+                    <div class="flex items-center justify-center bg-white border border-luxury-100 w-10 h-10 rounded-full shadow-sm ml-1">
+                        <span class="font-bold text-luxury-800 text-sm">${item.overall}</span>
+                    </div>
+                `;
+                listContainer.appendChild(card);
+            });
+        }
+
+        // --- STREAMING_CHUNK:Interaction and Data Update ---
+        function handleSelect(id) {
+            selectedNameId = id;
+            renderList(); 
+            updateDetails(id);
+            
+            // Mobile UX: Scroll to top of details when an item is selected
+            if (window.innerWidth < 1024) {
+                document.getElementById('explorer-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function updateDetails(id) {
+            const item = brandNames.find(b => b.id === id);
+            if(!item) return;
+
+            dNameFa.innerText = item.nameFa;
+            dNameEn.innerText = item.nameEn;
+            dScore.innerText = item.overall;
+            dMeaning.innerText = item.meaning;
+            dRoot.innerText = item.root;
+            dRelevance.innerText = item.relevance;
+            dVibe.innerText = item.vibe;
+            dLogo.innerText = item.nameEn;
+
+            renderChart(item.scores, item.nameFa);
+        }
+
+        // --- STREAMING_CHUNK:Chart rendering logic ---
+        function renderChart(scores, nameLabel) {
+            const ctx = document.getElementById('brandRadarChart').getContext('2d');
+            
+            const data = {
+                labels: ['لوکس بودن', 'مدرن/ترندی', 'پتانسیل جهانی', 'قدرت بصری', 'ماندگاری ذهنی'],
+                datasets: [{
+                    label: nameLabel,
+                    data: [scores.luxury, scores.modern, scores.global, scores.logo, scores.memory],
+                    backgroundColor: 'rgba(180, 142, 75, 0.1)', // Gold very transparent
+                    borderColor: 'rgba(180, 142, 75, 0.8)', // Gold
+                    pointBackgroundColor: '#18181b', // luxury-900
+                    pointBorderColor: '#ffffff',
+                    pointHoverBackgroundColor: '#ffffff',
+                    pointHoverBorderColor: '#18181b',
+                    borderWidth: 1.5,
+                    pointRadius: 4,
+                    pointHoverRadius: 6
+                }]
+            };
+
+            const config = {
+                type: 'radar',
+                data: data,
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        r: {
+                            angleLines: { color: 'rgba(0,0,0,0.04)' },
+                            grid: { color: 'rgba(0,0,0,0.04)' },
+                            pointLabels: {
+                                font: { size: 10, weight: '600' },
+                                color: '#71717a' // luxury-500
+                            },
+                            ticks: {
+                                display: false,
+                                min: 50,
+                                max: 100,
+                                stepSize: 10
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: 'rgba(24, 24, 27, 0.95)', // luxury-900
+                            titleColor: '#dfc79b', // goldlight
+                            bodyColor: '#ffffff',
+                            padding: 12,
+                            cornerRadius: 6,
+                            rtl: true,
+                            displayColors: false,
+                            titleFont: { size: 13, weight: 'bold' },
+                            bodyFont: { size: 12 }
+                        }
+                    }
+                }
+            };
+
+            if (radarChartInstance) {
+                radarChartInstance.destroy();
+            }
+            radarChartInstance = new Chart(ctx, config);
+        }
+
+        // --- STREAMING_CHUNK:Sorting logic ---
+        function sortData(type) {
+            if (type === 'overall') {
+                currentData.sort((a, b) => b.overall - a.overall);
+                btnOverall.className = "text-[10px] sm:text-xs bg-luxury-900 text-white px-3 py-1.5 rounded transition font-medium tracking-wide";
+                btnLuxury.className = "text-[10px] sm:text-xs bg-luxury-100 text-luxury-700 hover:bg-luxury-200 px-3 py-1.5 rounded transition font-medium tracking-wide";
+            } else if (type === 'luxury') {
+                currentData.sort((a, b) => b.scores.luxury - a.scores.luxury);
+                btnLuxury.className = "text-[10px] sm:text-xs bg-luxury-900 text-white px-3 py-1.5 rounded transition font-medium tracking-wide";
+                btnOverall.className = "text-[10px] sm:text-xs bg-luxury-100 text-luxury-700 hover:bg-luxury-200 px-3 py-1.5 rounded transition font-medium tracking-wide";
+            }
+            
+            const selectedExists = currentData.find(x => x.id === selectedNameId);
+            if(!selectedExists) selectedNameId = currentData[0].id;
+            
+            renderList();
+        }
+
+        window.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
